@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar producto - TAYRA</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #111827;
+            color: white;
+            padding: 30px;
+        }
+        h1 { color: #facc15; }
+        form {
+            max-width: 500px;
+            background: #1f2937;
+            padding: 25px;
+            border-radius: 10px;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+        }
+        input, textarea {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 10px;
+            margin-top: 6px;
+            border-radius: 5px;
+            border: 1px solid #4b5563;
+        }
+        button {
+            margin-top: 20px;
+            padding: 12px;
+            background: #facc15;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        a { color: #facc15; }
+    </style>
+</head>
+<body>
+
+    <h1>Registrar producto</h1>
+
+    <form action="../productos" method="POST">
+
+        <label for="ean">Código EAN</label>
+        <input type="text" id="ean" name="ean" required>
+
+        <label for="nombre">Nombre del producto</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="descripcion">Descripción</label>
+        <textarea id="descripcion" name="descripcion" rows="3"></textarea>
+
+        <label for="cantidad">Cantidad</label>
+        <input type="number" id="cantidad" name="cantidad" min="0" required>
+
+        <label for="precio">Precio</label>
+        <input type="number" id="precio" name="precio" min="0" step="0.01" required>
+
+        <button type="submit">Guardar producto</button>
+
+    </form>
+
+    <p><a href="../productos">Volver al inventario</a></p>
+
+</body>
+</html>

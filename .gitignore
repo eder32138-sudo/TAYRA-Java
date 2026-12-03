@@ -6,3 +6,5 @@ out/
 .env
 
 frontend/node_modules/
+
+TAYRA-Web/target/

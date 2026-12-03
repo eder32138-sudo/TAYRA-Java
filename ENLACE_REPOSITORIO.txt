@@ -1,1 +1,7 @@
+﻿REPOSITORIO GITHUB - PROYECTO TAYRA
+Autor: Eder Luis Díaz Mercado
+Ficha: 3186587
+Programa: Análisis y Desarrollo de Software (ADSO)
+
+Enlace:
 https://github.com/eder32138-sudo/TAYRA-Java
