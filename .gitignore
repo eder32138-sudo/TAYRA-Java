@@ -4,3 +4,5 @@ out/
 .idea/
 *.log
 .env
+
+frontend/node_modules/
